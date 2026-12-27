@@ -1,0 +1,8 @@
+ID,Type,Amount,Category,Bucket,Date,Note
+1,expense,4250.00,Groceries & Transit,Needs,2026-12-03,Weekly groceries and transit
+2,expense,18500.00,Housing & Bills,Needs,2026-12-05,Monthly utility bill
+3,expense,4200.00,Dining & Leisure,Wants,2026-12-08,Coffee with friends
+4,income,185000.00,Salary / Income,Savings,2026-12-10,December salary
+5,expense,10000.00,Investments,Savings,2026-12-12,Monthly investment
+6,expense,3800.00,Utilities,Needs,2026-12-15,Internet and mobile
+7,expense,2400.00,Dining & Leisure,Wants,2026-12-20,Weekend dinner
